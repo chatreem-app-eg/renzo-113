@@ -1,0 +1,443 @@
+{
+ "whatsapp": "201152249232",
+ "payNumber": "01152249232",
+ "paymentLink": "",
+ "banner": {
+  "on": false,
+  "ar": "",
+  "en": ""
+ },
+ "products": {
+  "1": {
+   "gender": "men"
+  },
+  "2": {
+   "gender": "men"
+  },
+  "3": {
+   "gender": "men",
+   "ar": "هودي إيدين ملاكمة"
+  },
+  "4": {
+   "gender": "men"
+  },
+  "5": {
+   "gender": "men"
+  },
+  "6": {
+   "gender": "men"
+  },
+  "7": {
+   "gender": "men"
+  },
+  "8": {
+   "gender": "men"
+  },
+  "9": {
+   "gender": "men"
+  },
+  "10": {
+   "gender": "men"
+  },
+  "11": {
+   "gender": "men"
+  },
+  "12": {
+   "gender": "men"
+  },
+  "13": {
+   "gender": "men"
+  },
+  "14": {
+   "gender": "men"
+  }
+ },
+ "coupons": [],
+ "newProducts": [],
+ "texts": {},
+ "v113": {
+  "clothing": [
+   {
+    "id": 101,
+    "ar": "طقم هودي وبنطلون واسع 313",
+    "en": "313 hoodie & wide sweatpants set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 بتاج مطرز",
+    "descEn": "Embroidered 313 crown logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-set-313-black.jpg"
+     }
+    ]
+   },
+   {
+    "id": 102,
+    "ar": "طقم هودي وبنطلون واسع 313",
+    "en": "313 hoodie & wide sweatpants set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 بتاج مطرز",
+    "descEn": "Embroidered 313 crown logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "عنابي",
+      "en": "Burgundy",
+      "hex": "#6e0f23",
+      "image": "i-clothing-set-313-burgundy.jpg"
+     }
+    ]
+   },
+   {
+    "id": 103,
+    "ar": "طقم هودي وجوجر 313",
+    "en": "313 hoodie & jogger set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 CLOTHING BRAND كريمي وبنطلون بشريط جانبي",
+    "descEn": "Cream 313 CLOTHING BRAND logo, side-stripe joggers",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أخضر زيتي",
+      "en": "Dark green",
+      "hex": "#4b5320",
+      "image": "i-clothing-set-313-jogger-green.jpg"
+     }
+    ]
+   },
+   {
+    "id": 104,
+    "ar": "طقم هودي وجوجر 313",
+    "en": "313 hoodie & jogger set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 CLOTHING BRAND كريمي وبنطلون بشريط جانبي",
+    "descEn": "Cream 313 CLOTHING BRAND logo, side-stripe joggers",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "عنابي",
+      "en": "Burgundy",
+      "hex": "#6e0f23",
+      "image": "i-clothing-set-313-jogger-burgundy-cream.jpg"
+     }
+    ]
+   },
+   {
+    "id": 105,
+    "ar": "طقم هودي وجوجر 313",
+    "en": "313 hoodie & jogger set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 CLOTHING BRAND فضي وبنطلون بشريط جانبي",
+    "descEn": "Silver 313 CLOTHING BRAND logo, side-stripe joggers",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-set-313-jogger-black-silver.jpg"
+     }
+    ]
+   },
+   {
+    "id": 106,
+    "ar": "طقم هودي وجوجر 313",
+    "en": "313 hoodie & jogger set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 أبيض وشريط جانبي أبيض",
+    "descEn": "White 313 logo, white side stripe",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "عنابي",
+      "en": "Burgundy",
+      "hex": "#6e0f23",
+      "image": "i-clothing-set-313-jogger-burgundy-white.jpg"
+     }
+    ]
+   },
+   {
+    "id": 107,
+    "ar": "طقم هودي وجوجر 313",
+    "en": "313 hoodie & jogger set",
+    "price": 900,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 313 THREE ONE THREE أحمر وأبيض وشريط جانبي",
+    "descEn": "Red/white 313 THREE ONE THREE logo, side stripe",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-set-313-jogger-black-red.jpg"
+     }
+    ]
+   },
+   {
+    "id": 108,
+    "ar": "هودي جمجمة جلتش",
+    "en": "Glitch skull hoodie",
+    "price": 600,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "طبعة جمجمة حمراء بتأثير جلتش",
+    "descEn": "Red glitch skull print",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "كحلي",
+      "en": "Navy",
+      "hex": "#192350",
+      "image": "i-clothing-hoodie-skull-navy.jpg"
+     }
+    ]
+   },
+   {
+    "id": 109,
+    "ar": "هودي جمجمة جلتش",
+    "en": "Glitch skull hoodie",
+    "price": 600,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "طبعة جمجمة حمراء بتأثير جلتش",
+    "descEn": "Red glitch skull print",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-hoodie-skull-black.jpg"
+     }
+    ]
+   },
+   {
+    "id": 110,
+    "ar": "هودي Ola",
+    "en": "Ola hoodie",
+    "price": 600,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار Ola كبير بلون كريمي على الصدر",
+    "descEn": "Large cream Ola script logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أخضر زيتي",
+      "en": "Dark green",
+      "hex": "#4b5320",
+      "image": "i-clothing-hoodie-ola-green.jpg"
+     }
+    ]
+   },
+   {
+    "id": 111,
+    "ar": "هودي ساموراي أوفر سايز",
+    "en": "Samurai oversized hoodie",
+    "price": 600,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار ساموراي صغير على الصدر، قصة أوفر سايز",
+    "descEn": "Small samurai emblem, oversized fit",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "عنابي",
+      "en": "Burgundy",
+      "hex": "#6e0f23",
+      "image": "i-clothing-hoodie-samurai-burgundy.jpg"
+     }
+    ]
+   },
+   {
+    "id": 112,
+    "ar": "تيشرت Ola",
+    "en": "Ola T-shirt",
+    "price": 500,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار أصفر نيون صغير على الصدر",
+    "descEn": "Small neon-yellow chest logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-tee-ola-black.jpg"
+     }
+    ]
+   },
+   {
+    "id": 113,
+    "ar": "تيشرت Ola",
+    "en": "Ola T-shirt",
+    "price": 500,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار أسود صغير على الصدر",
+    "descEn": "Small black chest logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أخضر ليموني",
+      "en": "Lime",
+      "hex": "#b6e03a",
+      "image": "i-clothing-tee-ola-lime.jpg"
+     }
+    ]
+   },
+   {
+    "id": 114,
+    "ar": "تيشرت Ola BERSERK أوفر سايز",
+    "en": "Ola BERSERK oversized T-shirt",
+    "price": 500,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "طبعة حمراء كبيرة على الظهر",
+    "descEn": "Large red back print",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-tee-ola-berserk.jpg"
+     }
+    ]
+   },
+   {
+    "id": 115,
+    "ar": "تيشرت 54",
+    "en": "54 T-shirt",
+    "price": 500,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار 54 أصفر نيون على الصدر",
+    "descEn": "Neon-yellow 54 chest logo",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أسود",
+      "en": "Black",
+      "hex": "#111111",
+      "image": "i-clothing-tee-54-black.jpg"
+     }
+    ]
+   },
+   {
+    "id": 116,
+    "ar": "تيشرت شمس يابانية 仲間",
+    "en": "Japanese red sun 仲間 T-shirt",
+    "price": 500,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "طبعة شمس حمراء وموجة وأغصان كرز على الصدر",
+    "descEn": "Red sun, brush wave and cherry branch print on the chest",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "أبيض",
+      "en": "White",
+      "hex": "#ffffff",
+      "image": "i-clothing-tee-japan-white.jpg"
+     }
+    ]
+   },
+   {
+    "id": 117,
+    "ar": "سويتشيرت نص سوستة VERTO",
+    "en": "VERTO half-zip sweatshirt",
+    "price": 0,
+    "gender": "both",
+    "type": "clothing",
+    "descAr": "شعار طائر VERTO صغير على الصدر",
+    "descEn": "Small VERTO bird logo on the chest",
+    "printText": "",
+    "variants": [
+     {
+      "ar": "رمادي فاتح",
+      "en": "Light grey",
+      "hex": "#c9c9c9",
+      "image": "i-clothing-sweat-verto-grey.jpg"
+     }
+    ]
+   }
+  ],
+  "soon": [
+   {
+    "id": "swim-1",
+    "ar": "مايوه محتشم (بوركيني) بتصاميم مبتكرة",
+    "en": "Modest swimwear (burkini), innovative designs",
+    "noteAr": "تشكيلة 1",
+    "noteEn": "Collection 1",
+    "image": "i-soon-swim-1.jpg"
+   },
+   {
+    "id": "swim-2",
+    "ar": "مايوه محتشم (بوركيني) بألوان نابضة",
+    "en": "Modest swimwear (burkini), vibrant colors",
+    "noteAr": "تشكيلة 2",
+    "noteEn": "Collection 2",
+    "image": "i-soon-swim-2.jpg"
+   },
+   {
+    "id": "swim-3",
+    "ar": "مايوه محتشم (بوركيني) تصاميم عصرية",
+    "en": "Modest swimwear (burkini), modern designs",
+    "noteAr": "تشكيلة 3",
+    "noteEn": "Collection 3",
+    "image": "i-soon-swim-3.jpg"
+   },
+   {
+    "id": "swim-4",
+    "ar": "مايوه محتشم (بوركيني) تغطية كاملة",
+    "en": "Modest swimwear (burkini), full coverage",
+    "noteAr": "تشكيلة 4",
+    "noteEn": "Collection 4",
+    "image": "i-soon-swim-4.jpg"
+   },
+   {
+    "id": "swim-5",
+    "ar": "مايوه محتشم (بوركيني) أناقة واحتشام بتفاصيل عصرية",
+    "en": "Modest swimwear (burkini), Elegant and modest, modern details",
+    "noteAr": "تشكيلة 5",
+    "noteEn": "Collection 5",
+    "image": "i-soon-swim-5.jpg"
+   },
+   {
+    "id": "swim-6",
+    "ar": "مايوه محتشم (بوركيني) طبعات زهرية وأقمشة سريعة الجفاف",
+    "en": "Modest swimwear (burkini), Floral prints, quick-dry fabrics",
+    "noteAr": "تشكيلة 6",
+    "noteEn": "Collection 6",
+    "image": "i-soon-swim-6.jpg"
+   },
+   {
+    "id": "swim-7",
+    "ar": "مايوه محتشم (بوركيني) تصاميم بطبعات ملونة وغطاء كامل",
+    "en": "Modest swimwear (burkini), Colorful prints, full coverage",
+    "noteAr": "تشكيلة 7",
+    "noteEn": "Collection 7",
+    "image": "i-soon-swim-7.jpg"
+   }
+  ]
+ }
+}
